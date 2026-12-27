@@ -27,6 +27,15 @@ A simple Python Quiz Application created as a beginner-level programming project
 `python quiz.py`
 
 
+## My Contributions
+
+- Developed the quiz application using Python
+- Created multiple choice questions
+- Implimented a 30 second timer for each question
+- Added score calculation
+- Implimented tracking of attempted and unattempted questions
+- Added submission date and time to the final results
+- Tested the application and corrected errors
 
 ## Learning Outcomes
 
