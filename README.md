@@ -27,6 +27,7 @@ A simple Python Quiz Application created as a beginner-level programming project
 
 `quiz.py`
 
+- `results.json` – Stores the quiz results and submission details.
 
 ## contributors 
 
