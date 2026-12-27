@@ -44,4 +44,6 @@ A simple Python Quiz Application created as a beginner-level programming project
 
 ## Project Purpose 
 
-Created to practise Python programming and improve problem solving skills through beginner level project 
+## Project Purpose
+
+The purpose of this project is to provide users with an easy and interactive way to test their knowledge, improve their understanding, and evaluate their performance through a quiz.
