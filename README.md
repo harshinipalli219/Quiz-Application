@@ -1,6 +1,6 @@
 # Quiz Application
 
-A simple Python Quiz Application created as a beginner-level programming project.
+A simple Quiz Application created as a beginner-level programming project.
 
 ## Features
 
