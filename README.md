@@ -11,20 +11,21 @@ A simple Python Quiz Application created as a beginner-level programming project
 - Shows final quiz results
 - records the date and time when quiz is submitted
 
-## Files
-
-- `quiz.py` – Python quiz program
 
 ## Technologies Used
 
 - Python
+- Lists and Dictionaries
+- Functions
+- Loops and Conditional Statements
+- File Handling 
 
 ## How to Run
 
-**For the normal quiz:**
+- Open the project in VS CODE
+- Run the python file:
 
-
-`python quiz.py`
+`quiz.py`
 
 
 ## contributors 
@@ -40,14 +41,6 @@ A simple Python Quiz Application created as a beginner-level programming project
 - Added a 30-second timer.
 - Added submission date and time.
 
-## Learning Outcomes
+## Project Purpose 
 
-Through this project, I practised:
-- Python programming
-- Lists and dictionaries
-- Loops and conditional statements
-- Functions
-
-## Author
-
-Created as a beginner Python project to improve my programming skills.
+Created to practise Python programming and improve problem solving skills through beginner level project 
