@@ -42,8 +42,6 @@ A simple Python Quiz Application created as a beginner-level programming project
 - Added a 30-second timer.
 - Added submission date and time.
 
-## Project Purpose 
-
 ## Project Purpose
 
 The purpose of this project is to provide users with an easy and interactive way to test their knowledge, improve their understanding, and evaluate their performance through a quiz.
